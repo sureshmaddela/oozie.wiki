@@ -1,3 +1,4 @@
+https://github.com/YahooArchive/oozie/wiki/Oozie-WF-use-cases
 **Map Reduce Action**
 `<workflow-app xmlns='uri:oozie:workflow:0.1' name='map-reduce-wf'>`
     `<start to='hadoop1' />`
